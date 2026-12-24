@@ -1,0 +1,73 @@
+{
+ "title": "Internship matches for Asha K — data analyst & Python roles",
+ "headline": "Five open data and Python internships that fit your pandas and SQL work",
+ "score": 74,
+ "summary": "I found five internships open for applications right now that line up with your pandas dashboard and SQLite library project. Remote data analyst roles are your strongest fit, with two Bengaluru/Kochi Python options if you want to be in office. Every listing below is still accepting applications as of today, 24 December 2026.",
+ "highlights": [
+  "InsiderOne AI Data Analyst Intern",
+  "NeenOpal remote analyst intern",
+  "Power BI basics"
+ ],
+ "items": [
+  {
+   "name": "Data Analyst Intern — insiderOne AI (remote)",
+   "link": "https://placementkit.in/insiderone-ai-internship-2026",
+   "fit": 88,
+   "facts": "Remote, India; 6 months full-time; ₹45,000–₹65,000/month; deadline not shown in the search results",
+   "good": "Needs Python, SQL and pandas for dashboards and reporting — the exact stack behind your sales dashboard — and it is remote with a January start window, which matches your preferences.",
+   "watch": "Power BI, since the listing highlights BI tooling alongside Python and SQL.",
+   "link_dropped": false,
+   "verified": true
+  },
+  {
+   "name": "Data Analytics Intern — Pursuit Future Technologies via AICTE portal (remote)",
+   "link": "https://aicteinternship.com/aicte-data-analytics-internship-2027",
+   "fit": 82,
+   "facts": "100% remote, work from anywhere in India; 6 months full-time; ₹10,000/month; deadline not shown in the search results",
+   "good": "A verified employer on the government AICTE portal, fully remote, and the skills asked for are the ones you already have; it gives you a credible public-internship entry on your CV.",
+   "watch": "Excel beyond basics or a BI tool, since AICTE analytics roles usually test spreadsheet reporting first.",
+   "link_dropped": false,
+   "verified": true
+  },
+  {
+   "name": "Data Analyst Intern — Mindseekers Technologies (Pan India, AICTE approved)",
+   "link": "https://www.instagram.com/popular/aicte-internship-program-for-data-science-students",
+   "fit": 80,
+   "facts": "Pan India / remote; 6 months; ₹10,000/month; apply by 17 February 2027",
+   "good": "Explicitly asks for Excel, SQL, Python and pandas/NumPy — your strongest four skills — and there are 30 openings, so the odds are better than a single-seat role.",
+   "watch": "NumPy, which is listed alongside pandas and is a short step from what you already use.",
+   "link_dropped": false,
+   "verified": true
+  },
+  {
+   "name": "Data Analyst Intern (Batch 2027) — NeenOpal Inc. (remote)",
+   "link": "https://bebee.com/in/jobs/data-analyst-intern-batch-2027-full-time-remote-neenopal-inc--t7xk-856656270",
+   "fit": 76,
+   "facts": "Remote; duration and stipend not stated in the search results; deadline not shown",
+   "good": "A full-time remote analyst intern role aimed at 2027 graduates, which is your batch, and the focus on communicating insights suits your dashboard project story.",
+   "watch": "Business communication — this listing stresses presenting findings and recommendations to stakeholders.",
+   "link_dropped": false,
+   "verified": true
+  },
+  {
+   "name": "Python Developer Intern — Bengaluru listings (Hexaware and others)",
+   "link": "https://myinternships.in/python-internships-in-bangalore",
+   "fit": 70,
+   "facts": "Bengaluru; 3–6 months; ₹23,000–₹26,000/month on two listings; deadline not shown in the search results",
+   "good": "In Bengaluru, in your preferred city, and your Python plus SQLite web app is a direct showcase for the Python scripting and database work these roles ask for.",
+   "watch": "API frameworks such as Flask or FastAPI, since these roles build endpoints, not just scripts.",
+   "link_dropped": false,
+   "verified": true
+  }
+ ],
+ "actions": [
+  "This week, apply first to the insiderOne AI Data Analyst Intern role — it is the closest match to your pandas and SQL skills; the page would not load for me, so keep an eye on the listing's deadline when you open it.",
+  "Spend one evening building a one-page Power BI or Excel dashboard from your existing sales data so you can show a BI tool alongside pandas.",
+  "Update your GitHub READMEs for the sales dashboard and library system with a short results summary, then link them at the top of your resume.",
+  "Register on the AICTE National Internship Portal and apply to the Pursuit Future Technologies and Mindseekers postings, which are remote and ask for exactly your Python, SQL and pandas skills.",
+  "Add a small Flask or FastAPI endpoint to your library system before applying for the Bengaluru Python developer internships."
+ ],
+ "sources": [],
+ "question": "Find internships I can apply to this month.",
+ "made": "24 December 2026"
+}

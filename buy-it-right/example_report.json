@@ -1,0 +1,59 @@
+{
+ "title": "Laptop for final-year project and programming, up to ₹55,000 (stretch ₹60,000)",
+ "headline": "Acer Aspire Go 14 is the pick — fastest chip for the money with 16GB and room to upgrade",
+ "score": 76,
+ "summary": "At your budget the Acer Aspire Go 14 (Core Ultra 5 125H, 16GB DDR5, 512GB) is the strongest all-rounder, but its tested battery life is around 5 hours, so it misses your 6-hour target. If the 6-hour battery and daily carry matter more than raw speed, the 1.1kg Acer Swift Lite 14 OLED is worth the stretch to about ₹58,000. Prices in India moved a lot in 2026, so treat every figure as indicative and confirm today's price and exact model code on the listing.",
+ "highlights": [
+  "Acer Aspire Go 14",
+  "About ₹52,500",
+  "Battery around 5 hours"
+ ],
+ "items": [
+  {
+   "name": "Acer Aspire Go 14 (AG14-71M)",
+   "link": "https://www.unfilteredgadgets.com/blog/best-laptop-under-60000-in-india",
+   "fit": 82,
+   "facts": "About ₹52,500 (Dec 2026 street); Core Ultra 5 125H, 16GB DDR5 (2 SODIMM slots, up to 32GB), 512GB NVMe SSD, 14-inch 1920x1200 IPS, 1.5kg, ~55Wh.",
+   "good": "The most processor for the money here — an H-series chip with dual-channel DDR5 that handles Python, many browser tabs and light photo editing, and you can add RAM later. No touchscreen, which you didn't want.",
+   "watch": "Battery is the weak point: a review of the same configuration recorded about 5 hours of screen-on time, under your 6-hour target. The screen is also average — low brightness and 45% NTSC colour, which will show in photo editing.",
+   "link_dropped": false,
+   "verified": true,
+   "general": true,
+   "price_unsure": false
+  },
+  {
+   "name": "Acer Swift Lite 14 OLED (SFL14-54M)",
+   "link": "https://www.unfilteredgadgets.com/blog/best-laptop-under-60000-in-india",
+   "fit": 78,
+   "facts": "About ₹58,000–₹59,400 on Acer's India store and other sellers (some listings show ₹62,999); Core Ultra 5 115U, 16GB LPDDR5, 512GB SSD, 14-inch WUXGA OLED 400 nits, 1.1kg.",
+   "good": "The lightest here at 1.1kg with an OLED screen — the easiest to carry to college every day and the best display for photo editing. Only a modest stretch over your ₹55,000.",
+   "watch": "The 16GB memory is soldered LPDDR5, so it is the ceiling — no upgrade to 32GB later. The U-series chip is a step below the Go 14's H-series, and you give up the Go 14's RAM expandability for the lighter body and better screen.",
+   "link_dropped": false,
+   "verified": true,
+   "general": true,
+   "price_unsure": true
+  },
+  {
+   "name": "Lenovo ThinkBook 16 (Ryzen 5 7535HS, 21MWA0AJIN)",
+   "link": "https://www.trendinone.com/news/best-laptops-under-60000-india-december-2026",
+   "fit": 70,
+   "facts": "About ₹46,990 (Dec 2026); Ryzen 5 7535HS, 16GB DDR5, 512GB SSD, 16-inch 1920x1200 IPS 300 nits, 1.75kg, two SSD slots, backlit keyboard, fingerprint reader, aluminium top.",
+   "good": "The best value of the three — a 45W Ryzen 5 HS, 16GB and 512GB for well under budget, plus a second SSD slot to grow storage and a 16:10 screen that's comfortable for code and lectures.",
+   "watch": "At 1.75kg it's the heaviest to carry every day, and 16 inches won't fit small college desks or bags easily. Confirm the model code on the listing, because ThinkBook 16 covers many configurations at many prices.",
+   "link_dropped": false,
+   "verified": true,
+   "general": true,
+   "price_unsure": false
+  }
+ ],
+ "actions": [
+  "Confirm the exact model code on the listing (AG14-71M, SFL14-54M, 21MWA0AJIN) — the same family name covers several configurations.",
+  "Check today's price and any bank offers: Indian laptop prices rose sharply in 2026 and move often, so the figures here are indicative only.",
+  "For the Aspire Go 14 and Swift Lite 14, look for a hands-on battery test matching your use (video lectures plus browser tabs) before paying, since the Go 14 tested near 5 hours.",
+  "Confirm Windows 11 Home and Office are included and check the warranty length; a cheaper DOS/Linux variant can look deceptively low.",
+  "If you pick the Swift Lite 14, be sure you're fine with 16GB soldered RAM, since it can't be upgraded."
+ ],
+ "sources": [],
+ "question": "What should I buy?",
+ "made": "24 December 2026"
+}
